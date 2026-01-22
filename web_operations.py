@@ -44,7 +44,7 @@ def serp_search(query, engine="google"):
     
     extracted_data = {
         "knowledge": full_response.get("knowledge",{}),
-        "organic": full_response.get("organic, []"),
+        "organic": full_response.get("organic", []),
         
     }
     
